@@ -17,7 +17,7 @@ lazy val commonSettings = Seq(
     // past the default budget of 32 long before it blows past anything that
     // deserves to be called a limit.
     CompilerFlags.maxInlines(128),
-  libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test,
+  libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test,
   testFrameworks += new TestFramework("munit.Framework"),
   // A snippet handed to `assertTypeChecks` is type-checked in the scope of its
   // call site, so the imports it leans on are genuinely used — by a string the
